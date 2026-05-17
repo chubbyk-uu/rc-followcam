@@ -1,0 +1,26 @@
+# ---- 大文件 ----
+# 源视频（用户素材，不放仓库）
+src/*.mp4
+src/*.mov
+src/*.MP4
+
+# 处理结果（可由脚本重新生成）
+outputs/
+
+# 中间产物（轨迹、crop 指令脚本）
+work/
+
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# ---- Claude Code ----
+.claude/
